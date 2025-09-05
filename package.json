@@ -1,0 +1,15 @@
+{
+  "name": "3d-shapecraft",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc",
+    "start": "vite preview"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0",
+    "vite": "^7.1.4"
+  }
+}
